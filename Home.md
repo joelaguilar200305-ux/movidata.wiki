@@ -2,16 +2,16 @@
 
 MoviData Panamá es un proyecto académico de analisis de transporte urbanp. Busca estudiar viajes sinteticos de Metro y Metrobus para entender la demanda, identificar las rutas mas transistadas y analizar la recaudacion. La propuesta utiliza Python y MongoDB, y contempla exportar resultados a Power BI. Aqui encontraras informacion para preparar el entorno, conocer la arquitectura y colaborar en el proyecto.
 
-### Indice d contenido
+### Indice d contenido fase 1
 
-* Instalacion y configuracion *** Requisitos y preparacion del entorno local.
-* Arquitectura del sistema *** Organización del proyecto, sus capas y el flujo de datos.
-* Diccionario de datos *** Descripción de los campos del conjunto de viajes.
-* Analisis y reportes *** Analisis de demanda, rutas, recaudacion y exportacion de resultados.
-* Guia de contribucion *** 
-Conversaciones para colaborar y dar seguimiento al trabajo.
+- [[FASE1: Diagrama de clases]] — Clases principales del proyecto y sus relaciones.
+
+- [[FASE1: Conjunto de datos de evidencia]] — Evidencia del conjunto de datos utilizado.
+
+- [[FASE1:Diccionario-de-Datos]] — Descripción de los campos del conjunto de datos.
 
 ### Inicio Rapido
+
 Clona el repositorio del proecto:
 
 `git clone https://github.com/joelaguilar200305-ux/movidata.git
