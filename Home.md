@@ -4,7 +4,7 @@ MoviData Panamá es un proyecto académico de analisis de transporte urbanp. Bus
 
 ### Indice d contenido fase 1
 
-- FASE1: Diagrama de clases — Clases principales del proyecto y sus relaciones.
+[FASE1: Diagrama de clases](https://github.com/joelaguilar200305-ux/movidata/wiki/FASE1:-Diagrama%E2%80%90de%E2%80%90clases)
 
 - FASE1: Conjunto de datos de evidencia — Evidencia del conjunto de datos utilizado.
 
