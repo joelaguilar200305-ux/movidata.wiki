@@ -22,8 +22,12 @@ El diagrama UML presenta la estructura propuesta para **MoviData Panamá** y las
 
 <img width="1084" height="661" alt="WhatsApp Image 2026-11-17 at 7 24 36 PM" src="https://github.com/user-attachments/assets/71eb285e-957a-4463-98d9-a6fa97fe8a6e" />
 
+_Figura 1. Diccionario de datos, modelo de almacenamiento y controles del conjunto de viajes_ .
+
 # **Flujo general**
 
 El DataLoader prepara los datos de viajes. El repositrio permite guardarlos o consultarlos en MongoDB, Luego, ReporteService solicita la estrategia de analisis mediante EstrategiaFactory, ejecuta el analisis sobre los datos y envia el resultado a ExportadorResultados.
 
 Esta organizacion aplica los patrones **Repositry** , **Strategy** ,  **Factory** , **Method** , **Singleton** y facilita agregar analaisis o cambiar la forma de acceder a los datos sin concentrar toda la logica en una sola clase.
+
+Los datos son sintéticos y se utilizan con fines académicos; no representan registros reales ni cifras oficiales del transporte público.
