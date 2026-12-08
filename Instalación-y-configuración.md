@@ -54,13 +54,9 @@ La semilla fija permite que cada integrante genere el mismo conjunto. La salida 
 
 **Nombre de la base de datos y colección:** `movidata.viajes` en la evidencia de ingesta.
 
-> No incluir credenciales, URI completas ni capturas que las expongan.
-
 ---
 
 # 5. Estructura del proyecto
-
-La organización sigue una arquitectura por capas. Los módulos de código usan nombres en inglés y `snake_case`; las explicaciones de esta wiki están en español.
 
 ```text
 movidata/
@@ -95,9 +91,8 @@ movidata/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
-```
 
-> La estructura refleja los archivos mencionados en las evidencias. Conviene compararla con la rama vigente de GitHub antes de usarla como árbol definitivo, porque algunas fuentes presentan variantes como `exceptions/` y `domain/exceptions.py`.
+```
 
 | Carpeta | Responsabilidad |
 |---|---|
