@@ -11,5 +11,3 @@ Algunos archivos documentados son:
 ## Actualización del tablero
 
 La documentación propone reemplazar o actualizar los archivos exportados para refrescar los datos en Power BI.
-
-**Captura del tablero final:**
