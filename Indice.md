@@ -1,4 +1,4 @@
-##  Navegación propuesta
+##  Navegación
 
 1. [[Inicio]]
 2. [[Descripción del proyecto]]
