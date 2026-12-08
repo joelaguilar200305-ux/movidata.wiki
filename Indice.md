@@ -1,0 +1,17 @@
+##  Navegación propuesta
+
+1. [[Inicio]]
+2. [[Descripción del proyecto]]
+3. [[Requisitos y tecnologías]]
+4. [[Instalación y configuración]]
+5. [[Estructura del proyecto]]
+6. [[Datos y diccionario de datos]]
+7. [[Arquitectura y diseño]]
+8. [[Flujo de datos]]
+9. [[Historias de usuario y fases]]
+10. [[Uso del sistema]]
+11. [[Visualización en Power BI]]
+12. [[Pruebas y calidad]]
+13. [[Limitaciones conocidas]]
+14. [[Glosario]]
+15. [[Créditos y referencias]
