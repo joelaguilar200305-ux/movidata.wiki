@@ -20,7 +20,3 @@ En esta wiki documentamos el propósito del proyecto, los datos, la arquitectura
 - [[Historias de usuario y fases]]
 - [[Instalación y configuración]]
 - [[Pruebas y calidad]]
-
-## Fases
-
--
