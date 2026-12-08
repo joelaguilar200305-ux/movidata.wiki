@@ -20,8 +20,6 @@ El backlog tiene seis épicas, 16 historias y un total de 70 puntos estimados. J
 | HU-09 | Medir demanda por hora y día de la semana. | 8 | Alta | SCRUM-31 documenta un EDA de un millón de viajes y SCRUM-34 agrega horas pico y matriz hora-día. Las horas pico reportadas son 7, 8, 17 y 18. |
 | — | Jerarquía de excepciones, logging y EDA. | — | — | SCRUM-29, SCRUM-30 y SCRUM-31 documentan trabajo adicional de soporte y exploración de datos. El EDA reporta que las horas 7, 8, 17 y 18 concentran el 68.88 % de los viajes; que estudiantes y jubilados pagan una tarifa promedio de 0.147 PAB frente a 0.295 PAB para usuarios regulares y turistas; y que los usuarios regulares representan el 68.27 % de los viajes. También reporta que Metro se concentra en las líneas 1 y 2, que Tarjeta Metro representa el 77.98 % de los medios de pago y que las distribuciones de distancia y duración están sesgadas a la derecha.
 
-![Validación de filtros y consultas para HU-08](MoviData_Wiki_Borrador/assets/HU-08-evidencia.png)\n\n![Validación de filtros y consultas para HU-08](MoviData_Wiki_Borrador/assets/HU-08-evidencia.png) |
-
 ## Fase 3 — Análisis avanzado y visualización
 
 | ID | Historia | Puntos | Prioridad | Evidencia resumida |
