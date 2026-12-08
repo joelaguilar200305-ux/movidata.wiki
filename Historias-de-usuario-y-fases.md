@@ -37,10 +37,4 @@ El backlog tiene seis épicas, 16 historias y un total de 70 puntos estimados. J
 | ID | Historia | Puntos | Prioridad | Evidencia resumida |
 |---|---|---:|---|---|
 | HU-15 | Crear pruebas unitarias para las clases principales. | 5 | Media | Hay pruebas específicas descritas en HU-05 y SCRUM-34; el estado de la suite completa:  |
-| HU-16 | Completar documentación técnica y manual de usuario. | 5 | Alta | Se proporcionaron documentos técnicos e informes de historias; ubicación final en el repositorio:  |
-
-![Prueba simulada de inserción del repositorio para HU-07](MoviData_Wiki_Borrador/assets/HU-07-evidencia.png)
-
-![Resultados de las consultas de rutas y orígenes para HU-10](MoviData_Wiki_Borrador/assets/HU-10-evidencia.png)
-
-![Validación de resultados de recaudación para HU-11](MoviData_Wiki_Borrador/assets/HU-11-evidencia.png)
+| HU-16 | Completar documentación técnica y manual de usuario. | 5 | Alta | Se proporcionaron documentos técnicos e informes de historias; ubicación final en el repositorio:
