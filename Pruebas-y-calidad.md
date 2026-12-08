@@ -34,7 +34,6 @@
 - SCRUM-29: comprobación de que `DataLoadError`, `RepositoryError` y `AnalysisError` heredan de `AppError`.
 - HU-05: validación de calidad en MongoDB para un millón de documentos.
 
-**Comando único para ejecutar la suite completa:** 
 
 ## Resultados de calidad reportados
 
