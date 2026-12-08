@@ -13,4 +13,4 @@
 * [[Pruebas y calidad]]
 * [[Limitaciones conocidas]]
 * [[Glosario]]
-* [[Créditos y referencias]
+* [[Créditos y referencias]]
