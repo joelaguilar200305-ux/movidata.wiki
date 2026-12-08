@@ -14,9 +14,9 @@ En esta wiki documentamos el propósito del proyecto, los datos, la arquitectura
 
 ## Páginas principales
 
+- [[Arquitectura y diseño]]
 - [[Descripción del proyecto]]
 - [[Datos y diccionario de datos]]
-- [[Arquitectura y diseño]]
 - [[Historias de usuario y fases]]
 - [[Instalación y configuración]]
 - [[Pruebas y calidad]]
