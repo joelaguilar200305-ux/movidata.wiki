@@ -37,4 +37,4 @@ MoviData se organiza en capas para separar los datos del negocio, el acceso a Mo
 
 ## Diagrama de clases
 
-La wiki ya incluye una página titulada [[FASE1: Diagrama‐de‐clases]]. Se recomienda conservar el diagrama allí y actualizar la descripción para reflejar `Tarjeta` con `card_id`, `user_type` y `district`, la relación de uno a muchos con `Viaje`, y las estrategias añadidas posteriormente.
+La wiki ya incluye una página titulada [[Diagrama‐de‐clases]]. Se recomienda conservar el diagrama allí y actualizar la descripción para reflejar `Tarjeta` con `card_id`, `user_type` y `district`, la relación de uno a muchos con `Viaje`, y las estrategias añadidas posteriormente.
