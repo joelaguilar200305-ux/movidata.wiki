@@ -12,8 +12,4 @@ Algunos archivos documentados son:
 
 La documentación propone reemplazar o actualizar los archivos exportados para refrescar los datos en Power BI.
 
-**Pasos exactos para abrir el informe de Power BI:** 
-
-**Archivo `.pbix` o ubicación del informe:** 
-
-**Captura del tablero final:** 
+**Captura del tablero final:**
