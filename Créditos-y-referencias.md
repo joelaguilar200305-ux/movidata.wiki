@@ -17,4 +17,8 @@
 
 **Enlace al tablero de Jira:** 
 
+https://pedrogarciaaguilar360.atlassian.net/jira/software/projects/SCRUM/boards/1?filter=&groupBy=none
+
 **Fecha de última actualización de esta wiki:** 
+
+12 de Dic de 2026
