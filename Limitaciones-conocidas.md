@@ -1,0 +1,9 @@
+- Los datos son sintéticos; los patrones observados reflejan las reglas del generador y no necesariamente la movilidad real de la ciudad.
+- El archivo local documentado contiene 2,000,000 de viajes, pero MongoDB Atlas y varios análisis utilizan un subconjunto de 1,000,000. Se debe indicar el tamaño de muestra junto a cada resultado.
+- El informe de ingesta registra que `hour` quedó como texto en la colección de MongoDB. La corrección de la importación está pendiente de confirmar.
+- El campo `day_of_week` aparece en inglés (Monday a Sunday) en las exportaciones documentadas.
+- Los archivos en `data/`, `exports/`, `logs/`, el entorno `.venv/` y `.env` se excluyen del repositorio.
+- El top 10 de destinos de SCRUM-34 aparece solo para Metrobus porque, según el informe, ese modo tiene más viajes y paradas. Debe interpretarse como salida del conjunto y criterio de agrupación usados.
+- La documentación técnica menciona MongoDB 7.x, mientras que la guía de Atlas muestra 8.0.34. Confirmar la versión objetivo vigente: 
+- La documentación utiliza variantes de nombres (`ReportService`/`ReporteService`, `IAnalysisStrategy`/`IEstrategiaAnalisis`). Confirmar cuál corresponde al código actual: 
+- Estado actual del tablero Power BI y del PR de SCRUM-34:
