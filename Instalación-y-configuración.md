@@ -1,5 +1,3 @@
-> Esta guía reúne los pasos documentados. La URI de MongoDB y cualquier contraseña deben permanecer en `.env` y no deben publicarse en la wiki ni en GitHub.
-
 ## Requisitos previos
 
 - Python 3.12 o superior.
