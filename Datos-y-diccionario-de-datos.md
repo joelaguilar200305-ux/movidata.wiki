@@ -28,3 +28,8 @@ El archivo `viajes_movidata.csv` contiene 16 campos. En el modelo de dominio, lo
 ## Validaciones de ingesta documentadas
 
 El `DataLoader` elimina espacios sobrantes, convierte fechas y valores numéricos, elimina duplicados por `trip_id`, descarta registros inválidos, valida horas entre 0 y 23, modos de transporte y tipos de usuario permitidos, y reporta cuántos registros fueron leídos, cargados y descartados.
+
+***
+
+<img width="612" height="493" alt="image" src="https://github.com/user-attachments/assets/ce6613b8-ee1e-4b87-9781-bdb0774afecc" />
+
