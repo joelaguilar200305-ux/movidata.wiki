@@ -45,11 +45,13 @@ La semilla fija permite que cada integrante genere el mismo conjunto. La salida 
 ## Configurar MongoDB Atlas
 
 1. Crear o seleccionar el proyecto y clúster de Atlas del equipo.
+
+***
+<img width="556" height="286" alt="image" src="https://github.com/user-attachments/assets/0e374f29-96d1-49eb-a367-3b1e48142b8a" />
+
+***
+
 2. Crear las credenciales de base de datos y autorizar las direcciones IP que necesiten conectarse.
 3. Guardar la URI de conexión en `.env`, según los nombres que lea la configuración del proyecto.
 4. Mantener `.env` fuera del control de versiones.
 5. Comprobar la conexión desde el proyecto.
-
-**Nombre de la variable de entorno que utiliza la versión actual:** 
-
-**Nombre de la base de datos y colección:** `movidata.viajes` en la evidencia de ingesta.
