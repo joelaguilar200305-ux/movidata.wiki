@@ -33,7 +33,7 @@ flowchart LR
 | Yoel Aguilar | Líder técnico: repositorio, estrategias de análisis, exportación y pruebas |
 | Rodrigo Sanchez | Arquitectura de datos y dashboard en Power BI |
 | Fernando Santamaria | Documentación y BI |
-| Pedro Garcia | **[COMPLETAR su aporte]** |
+| Pedro Garcia | Ingesta de datos (DataLoader y validaciones), estrategia de demanda (HU-09) y primera versión del servicio de reportes |
 | Angel Cardenas | **[COMPLETAR su aporte]** |
 
 ## Índice de la documentación
@@ -69,6 +69,7 @@ flowchart LR
 | Versión | Fecha | Descripción | Autor |
 | --- | --- | --- | --- |
 | 1.0 | 11/12/2026 | Versión final para la presentación | Equipo MoviData |
+
 
 
 
