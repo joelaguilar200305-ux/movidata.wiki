@@ -54,3 +54,6 @@ flowchart LR
 
 ---
 [Volver al índice](Home) · Anterior: Manejo de excepciones y logging · Siguiente: Instalación y configuración
+
+
+**Ver también:** [Visualización en Power BI](Visualización-en-Power-BI), con el detalle de las visualizaciones del tablero.

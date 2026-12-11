@@ -52,11 +52,11 @@ flowchart LR
 9. [Flujo de datos](Flujo-de-datos)
 10. [Descripción de los análisis](Descripcion-de-los-analisis)
 11. [Manejo de excepciones y logging](Manejo-de-excepciones-y-logging)
-12. [Dashboard en Power BI](Dashboard-Power-BI)
+12. [Dashboard en Power BI](Dashboard-Power-BI) · [Visualización en Power BI](Visualización-en-Power-BI)
 
 **Para usar el sistema**
 13. [Instalación y configuración](Instalación-y-configuración)
-14. [Manual de usuario](Manual-de-usuario)
+14. [Manual de usuario](Manual-de-usuario) · [Uso del sistema](Uso-del-sistema)
 
 **Calidad y gestión**
 15. [Pruebas y calidad](Pruebas-y-calidad)
@@ -69,5 +69,6 @@ flowchart LR
 | Versión | Fecha | Descripción | Autor |
 | --- | --- | --- | --- |
 | 1.0 | 11/12/2026 | Versión final para la presentación | Equipo MoviData |
+
 
 

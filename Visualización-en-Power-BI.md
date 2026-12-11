@@ -11,3 +11,6 @@ Algunos archivos documentados son:
 ## Actualización del tablero
 
 La documentación propone reemplazar o actualizar los archivos exportados para refrescar los datos en Power BI.
+
+
+**Ver también:** [Dashboard en Power BI](Dashboard-Power-BI), con la captura general y la relación con los archivos de exports/.

@@ -151,3 +151,6 @@ python -m pytest
 ## 10. ¿Dónde pedir ayuda?
 
 Abre un issue en https://github.com/joelaguilar200305-ux/movidata o escribe al líder técnico del equipo, Yoel Aguilar.
+
+
+**Ver también:** [Uso del sistema](Uso-del-sistema), la guía de uso complementaria del equipo.

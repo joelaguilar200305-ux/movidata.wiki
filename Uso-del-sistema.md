@@ -23,3 +23,5 @@ python -m scripts.export_reports
 ```
 
 La evidencia de SCRUM-34 indica que, para un millón de viajes, la exportación tardó cerca de cuatro minutos y produjo 22 archivos en `exports/`. El tiempo puede variar según el equipo y la conexión.
+
+**Ver también:** [Manual de usuario](Manual-de-usuario), con la instalación paso a paso y la solución de problemas.
