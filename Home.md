@@ -46,7 +46,7 @@ flowchart LR
 **Documentación técnica**
 4. [Arquitectura y diseño](Arquitectura-y-diseño)
 5. [Patrones de diseño y SOLID](Patrones-de-diseno-y-SOLID)
-6. [Diagrama de clases](Diagrama-de-clases)
+6. [Diagrama de clases](Diagrama‐de‐clases)
 7. [Estructura del proyecto](Estructura-del-proyecto)
 8. [Datos y diccionario de datos](Datos-y-diccionario-de-datos)
 9. [Flujo de datos](Flujo-de-datos)
@@ -69,4 +69,5 @@ flowchart LR
 | Versión | Fecha | Descripción | Autor |
 | --- | --- | --- | --- |
 | 1.0 | 11/12/2026 | Versión final para la presentación | Equipo MoviData |
+
 
