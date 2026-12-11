@@ -1,4 +1,4 @@
-El archivo `viajes_movidata.csv` contiene 16 campos. En el modelo de dominio, los datos del usuario se representan mediante `Tarjeta`; `Viaje` guarda `card_id` para relacionarse con ella.
+El archivo `viajes_movidata.csv` contiene 16 campos. En el modelo de dominio, los datos del usuario se representan mediante `Card`; `Trip` guarda `card_id` para relacionarse con ella.
 
 | Campo | Tipo | Descripción | Ejemplo |
 |---|---|---|---|
@@ -21,8 +21,8 @@ El archivo `viajes_movidata.csv` contiene 16 campos. En el modelo de dominio, lo
 
 ## Entidades
 
-- **Viaje:** contiene los campos propios del recorrido, además de `card_id`.
-- **Tarjeta:** contiene `card_id`, `user_type` y `district`.
+- **Trip:** contiene los campos propios del recorrido, además de `card_id`.
+- **Card:** contiene `card_id`, `user_type` y `district`.
 - **Relación:** una tarjeta puede asociarse con varios viajes.
 
 ## Validaciones de ingesta documentadas

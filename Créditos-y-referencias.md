@@ -4,7 +4,7 @@
 - **Curso:** Programación 2, EID 1012.
 - **Institución:** Instituto Técnico Superior Especializado (ITSE).
 - **Docente:** Joel Guerrero.
-- **Equipo:** 
+- **Equipo:** Yoel Aguilar (líder técnico), Rodrigo Sanchez (arquitectura de datos y dashboard), Pedro Garcia (ingesta y demanda), Angel Cardenas (análisis) y Fernando Santamaria (documentación y BI).
 - **Responsables por historia:** consultar Jira para mantener los datos actualizados.
 
 ## Referencias del proyecto
@@ -21,4 +21,4 @@ https://pedrogarciaaguilar360.atlassian.net/jira/software/projects/SCRUM/boards/
 
 **Fecha de última actualización de esta wiki:** 
 
-12 de Dic de 2026
+11 de diciembre de 2026

@@ -1,22 +1,24 @@
 ```text
 movidata/
 ├── config/
-│   └── conexion_mongo.py          # Configuración y conexión a MongoDB
+│   └── mongo_connection.py         # Configuración y conexión a MongoDB (Singleton)
 ├── domain/
-│   ├── viaje.py                   # Entidad Viaje
-│   └── tarjeta.py                 # Entidad Tarjeta
+│   ├── trip.py                    # Entidad Trip
+│   ├── card.py                    # Entidad Card
+│   └── exceptions.py              # Jerarquía de excepciones (AppError)
 ├── repositories/
-│   ├── i_viaje_repository.py      # Contrato del repositorio
-│   └── mongo_viaje_repository.py  # Implementación para MongoDB
+│   ├── i_trip_repository.py       # Contrato del repositorio
+│   └── mongo_trip_repository.py   # Implementación para MongoDB
 ├── analysis/
 │   ├── i_analysis_strategy.py     # Interfaz de análisis
 │   ├── analysis_result.py        # Resultado común
 │   ├── demand_analysis.py
 │   ├── routes_analysis.py
 │   ├── profiles_analysis.py
+│   ├── revenue_analysis.py
 │   └── strategy_factory.py
 ├── services/
-│   └── reporte_service.py        # Coordinación y exportación de reportes
+│   └── report_service.py         # Coordinación y exportación de reportes
 ├── utils/
 │   ├── data_loader.py            # Lectura y limpieza del CSV
 │   └── logging_config.py         # Configuración de registros
@@ -28,6 +30,8 @@ movidata/
 ├── exports/                      # Resultados locales, excluidos de Git
 ├── docs/                         # Documentación y resultados del EDA
 ├── tests/                        # Pruebas y validaciones
+├── MOVIDATA.pbix                 # Dashboard de Power BI
+├── load_to_mongo.py              # Carga progresiva del CSV a Atlas
 ├── .gitignore
 ├── requirements.txt
 └── README.md

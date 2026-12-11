@@ -13,5 +13,5 @@
 | Singleton | Patrón que centraliza una única instancia compartida de un componente, como la conexión. |
 | Sprint | Periodo de trabajo planificado dentro de Scrum. |
 | Strategy | Patrón que permite intercambiar algoritmos mediante una interfaz común. |
-| Tarjeta | Entidad que guarda el identificador, tipo de usuario y distrito asociados a los viajes. |
-| Viaje | Registro de un recorrido con su modo, ruta, origen, destino, fecha, tarifa y otros atributos. |
+| Card (tarjeta) | Entidad que guarda el identificador, tipo de usuario y distrito asociados a los viajes. |
+| Trip (viaje) | Registro de un recorrido con su modo, ruta, origen, destino, fecha, tarifa y otros atributos. |
