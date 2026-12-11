@@ -113,16 +113,18 @@ Estos archivos no se suben a GitHub: se entregan al equipo de Power BI en un arc
 
 ### Cómo interpretar el tablero
 
-**[COMPLETAR con las páginas reales del dashboard del PR #26. Esta tabla es una guía de lo que se espera.]**
-
 | Visualización | Qué muestra |
 | --- | --- |
-| Tarjetas de indicador | Total de viajes, recaudación total (PAB) y tarifa promedio |
-| Viajes por modo | Comparación entre Metro y Metrobus |
-| Mapa de calor | Viajes por hora y día de la semana; los colores más intensos son las horas pico |
-| Top 10 de orígenes y destinos | Las paradas con más viajes |
-| Viajes por tipo de usuario y distrito | Quiénes viajan y desde dónde |
-| Recaudación por día y modo | Ingresos de cada día de la semana y de cada modo |
+| Tarjetas superiores | Total de viajes (1,000,000), recaudación total (252,450.16 PAB), hora pico (17:00) y día pico (Saturday) |
+| Botones de densidad (hora, día, zona) | Filtran por nivel Alta, Media o Baja |
+| Botones de transporte | Filtran por Metro o Metrobus |
+| Mapa de calor interactivo | Dónde se concentran los viajes en el mapa de Panamá |
+| Demanda por hora | Viajes de cada hora del día |
+| Demanda por día | Viajes de cada día de la semana |
+| Rutas más utilizadas | Ranking de rutas con más viajes |
+| Recaudación por transporte | Reparto de los ingresos entre Metro y Metrobus |
+
+Más detalle en la página [Dashboard en Power BI](Dashboard-Power-BI).
 
 Los gráficos son interactivos: al hacer clic en una barra o en un filtro, el resto del tablero se ajusta.
 

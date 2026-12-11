@@ -1,32 +1,56 @@
 # Dashboard en Power BI
 
-El dashboard no se conecta a MongoDB. Lee los **22 archivos CSV y JSON** de la carpeta `exports/`, que genera Python con `python -m scripts.export_reports`.
+El dashboard **MoviData Panamá: Inteligencia de movilidad urbana** no se conecta a MongoDB. Lee los **22 archivos CSV y JSON** de la carpeta `exports/`, que genera Python con `python -m scripts.export_reports`.
 
-```text
-MongoDB Atlas -> Python (análisis) -> exports/ -> Power BI
+```mermaid
+flowchart LR
+    A[(MongoDB Atlas)] --> B[Python: 4 análisis]
+    B --> C[exports/ CSV y JSON]
+    C --> D[Power BI]
 ```
 
-## Archivo
+![Dashboard MoviData Panamá](images/dashboard-movidata.png)
 
-**[COMPLETAR: nombre y ubicación del .pbix]**
+*Figura 1. Vista general del dashboard en Power BI Desktop (página MOVIDATA).*
 
-## Fuentes de datos
+## Visualizaciones
 
-| Página del dashboard | Archivos que usa |
+| Zona | Visualización | Qué muestra |
+| --- | --- | --- |
+| Indicadores | **Total viajes** | 1,000,000 de viajes analizados |
+| Indicadores | **Recaudación** | 252,450.16 PAB en total |
+| Indicadores | **Hora pico** | 17:00 |
+| Indicadores | **Día pico** | Saturday (sábado) |
+| Filtros | **Densidad por hora, por día y por zona** | Botones Alta / Media / Baja para filtrar por nivel de densidad |
+| Filtros | **Transporte** | Botones Metro / Metrobus para filtrar el modo |
+| Mapa | **Mapa de calor interactivo** | Concentración de viajes en el mapa de Panamá, con leyenda Alta, Media y Baja |
+| Gráficos | **Demanda por hora** | Viajes en cada hora del día; las barras se colorean según la densidad |
+| Gráficos | **Demanda por día** | Viajes por día de la semana |
+| Gráficos | **Rutas más utilizadas** | Ranking de rutas: Línea 1, Línea 2, C800-Albrook, C500-Tocumen, M500-Las Cumbres |
+| Gráficos | **Recaudación por transporte** | Gráfico circular: Metro B/. 135,380.05 (53.63 %) y Metrobus B/. 117,070.11 (46.37 %) |
+
+## Cómo usarlo
+
+- Los gráficos son **interactivos**: al hacer clic en una barra, un botón de densidad o un modo de transporte, el resto del tablero se filtra.
+- Las tarjetas superiores resumen el estado general.
+- El código de colores es el mismo en todo el tablero: **naranja = densidad alta**, **amarillo = media**, **verde = baja**.
+
+## Relación con los análisis de Python
+
+| Visual | Archivos de `exports/` |
 | --- | --- |
-| **[COMPLETAR: página 1]** | `demand_*.csv` |
-| **[COMPLETAR: página 2]** | `profiles_*.csv` |
-| **[COMPLETAR: página 3]** | `routes_*.csv` |
-| **[COMPLETAR: página 4]** | `revenue_*.csv` |
+| Demanda por hora, por día, hora y día pico, mapa de calor | `demand_*.csv` |
+| Rutas más utilizadas | `routes_top_routes.csv` |
+| Recaudación por transporte | `revenue_by_mode.csv` |
+| Filtro y distribución por modo | `profiles_by_mode.csv` |
 
-## Cómo actualizar los datos
+## Archivo y actualización de datos
+
+**Archivo:** **[COMPLETAR: nombre y ubicación del .pbix]**
 
 1. Ejecutar `python -m scripts.export_reports` para regenerar `exports/`.
-2. En Power BI, abrir el `.pbix` y presionar **Actualizar**.
+2. En Power BI abrir el `.pbix` y presionar **Actualizar**.
 3. Si no encuentra los archivos: *Transformar datos → Configuración de origen de datos → Cambiar origen* y apuntar a la carpeta `exports/`.
-
-> Rodrigo: completa las filas marcadas con las páginas y visuales reales del PR #26 y agrega capturas de pantalla.
-
 
 ---
 [Volver al índice](Home) · Anterior: Manejo de excepciones y logging · Siguiente: Instalación y configuración
