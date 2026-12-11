@@ -34,7 +34,7 @@ flowchart LR
 | Rodrigo Sanchez | Arquitectura de datos y dashboard en Power BI |
 | Fernando Santamaria | Documentación y BI |
 | Pedro Garcia | Ingesta de datos (DataLoader y validaciones), estrategia de demanda (HU-09) y primera versión del servicio de reportes |
-| Angel Cardenas | **[COMPLETAR su aporte]** |
+| Angel Cardenas | Desarrollador de análisis |
 
 ## Índice de la documentación
 
