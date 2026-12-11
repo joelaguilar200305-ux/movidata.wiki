@@ -1,4 +1,4 @@
-# Manual de usuario
+﻿# Manual de usuario
 
 Este manual explica cómo instalar y usar MoviData Panamá, paso a paso. Está dirigido a quien va a **usar** el proyecto, no a modificarlo.
 
@@ -107,7 +107,7 @@ Estos archivos no se suben a GitHub: se entregan al equipo de Power BI en un arc
 ## 7. Abrir el tablero en Power BI
 
 1. Abre **Power BI Desktop**.
-2. Abre el archivo del tablero (`.pbix`): **[COMPLETAR: nombre y ubicación del archivo .pbix]**.
+2. Abre el archivo del tablero (`.pbix`): `MOVIDATA.pbix`, en la carpeta principal del repositorio.
 3. Si Power BI no encuentra los datos, ve a *Inicio → Transformar datos → Configuración de origen de datos*, elige **Cambiar origen** y selecciona la carpeta `exports/` de tu computador.
 4. Presiona **Actualizar** en la pestaña *Inicio* para cargar los archivos más recientes.
 
@@ -154,3 +154,4 @@ Abre un issue en https://github.com/joelaguilar200305-ux/movidata o escribe al l
 
 
 **Ver también:** [Uso del sistema](Uso-del-sistema), la guía de uso complementaria del equipo.
+

@@ -1,4 +1,4 @@
-# Dashboard en Power BI
+﻿# Dashboard en Power BI
 
 El dashboard **MoviData Panamá: Inteligencia de movilidad urbana** no se conecta a MongoDB. Lee los **22 archivos CSV y JSON** de la carpeta `exports/`, que genera Python con `python -m scripts.export_reports`.
 
@@ -46,7 +46,7 @@ flowchart LR
 
 ## Archivo y actualización de datos
 
-**Archivo:** **[COMPLETAR: nombre y ubicación del .pbix]**
+**Archivo:** `MOVIDATA.pbix`, en la carpeta principal del repositorio
 
 1. Ejecutar `python -m scripts.export_reports` para regenerar `exports/`.
 2. En Power BI abrir el `.pbix` y presionar **Actualizar**.
@@ -57,3 +57,4 @@ flowchart LR
 
 
 **Ver también:** [Visualización en Power BI](Visualización-en-Power-BI), con el detalle de las visualizaciones del tablero.
+
