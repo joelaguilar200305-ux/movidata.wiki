@@ -42,3 +42,23 @@ En el subconjunto de un millón de documentos de MongoDB, el informe de ingesta 
 ## Registro de eventos
 
 `utils/logging_config.py` define `get_logger()` para enviar mensajes a consola y a `logs/movidata.log`. Los niveles documentados son DEBUG, INFO, WARNING y ERROR. La carpeta `logs/` se excluye mediante `.gitignore`.
+
+## Pruebas automáticas con pytest
+
+El proyecto tiene **29 pruebas automáticas** con pytest, que se ejecutan sin MongoDB ni internet:
+
+| Archivo | Pruebas | Qué verifica |
+| --- | --- | --- |
+| `tests/test_strategies.py` | 9 | Estrategias de demanda, perfiles y rutas, creadas con `StrategyFactory` |
+| `tests/test_repository.py` | 17 | Métodos del repositorio con una colección falsa en memoria |
+| `tests/test_data_loader.py` | 3 | Lectura y conversión de los datos del CSV |
+
+Para ejecutarlas, con el entorno virtual activo:
+
+```powershell
+python -m pytest -q
+```
+
+Resultado esperado: `29 passed`.
+
+Las pruebas del repositorio usan una colección falsa en lugar de MongoDB. Esto es posible gracias al patrón Repository: el código depende de la interfaz y no de la base de datos.

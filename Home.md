@@ -1,6 +1,6 @@
-# MoviData Panamá
+﻿# MoviData Panamá
 
-![Python](https://img.shields.io/badge/Python-3.14-blue) ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-green) ![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow) ![Tests](https://img.shields.io/badge/pytest-26%20pruebas-brightgreen) ![Version](https://img.shields.io/badge/versi%C3%B3n-1.0-lightgrey)
+![Python](https://img.shields.io/badge/Python-3.14-blue) ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-green) ![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow) ![Tests](https://img.shields.io/badge/pytest-29%20pruebas-brightgreen) ![Version](https://img.shields.io/badge/versi%C3%B3n-1.0-lightgrey)
 
 > Análisis de movilidad urbana del Metro y el Metrobus de Panamá sobre **1,000,000 de viajes**, con Python, MongoDB Atlas, patrones de diseño y un dashboard en Power BI.
 
@@ -69,3 +69,4 @@ flowchart LR
 | Versión | Fecha | Descripción | Autor |
 | --- | --- | --- | --- |
 | 1.0 | 11/12/2026 | Versión final para la presentación | Equipo MoviData |
+
