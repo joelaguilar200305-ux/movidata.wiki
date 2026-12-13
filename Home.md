@@ -6,13 +6,8 @@
 
 | | |
 | --- | --- |
-| **Institución** | Instituto Técnico Superior Especializado (ITSE) |
-| **Asignatura** | Programación 2 (EID 1012) |
-| **Profesor** | Joel Guerrero |
 | **Repositorio** | https://github.com/joelaguilar200305-ux/movidata |
 | **Versión** | 1.0 |
-| **Fecha de última revisión** | 11 de diciembre de 2026 |
-
 ## Resumen
 
 MoviData Panamá carga viajes del transporte público en MongoDB Atlas, los analiza con Python (demanda, perfiles, rutas y recaudación) y exporta los resultados a archivos CSV y JSON que alimentan un dashboard en Power BI.
